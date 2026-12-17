@@ -1,6 +1,9 @@
 # EZ Mapping
 
-Key mapper gamepad untuk Android, oleh NoSeeMe. Petakan tombol gamepad Bluetooth (mis. stick PS4) menjadi sentuhan layar, tanpa root, memakai Shizuku.
+Key mapper gamepad untuk Android, oleh NoSeeLie. Petakan tombol gamepad Bluetooth (mis. stick PS4) menjadi sentuhan layar, tanpa root, memakai Shizuku.
+
+## Pengujian
+Dibuat dan dites langsung di Honkai: Star Rail (Android) memakai stick PS4 di Sharp AQUOS R3. Preset dua profile-nya (Eksplorasi & Battle) disusun untuk HUD game tersebut; posisi tombol tetap bisa diatur sendiri lewat editor visual untuk game lain.
 
 Privacy policy: https://sites.google.com/view/ez-mapping
 
